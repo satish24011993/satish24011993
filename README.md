@@ -8,7 +8,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
 <!-- Readme Contribution Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=satish24011993&theme=react-dark&bg_color=20232a&hide_border=true" width="100%"/>
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=satish24011993&theme=react-dark&bg_color=20232a&hide_border=true" width="100%"/> -->
 
 <!-- Profile Visitors Count -->
 <p align="center"><img src="https://komarev.com/ghpvc/?username=satish24011993&abbreviated=true" alt="satish" /></p>
